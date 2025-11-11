@@ -1,0 +1,3 @@
+﻿  PR08.1.char.cpp
+C:\Users\imyku\Desktop\Student\PR08.1.char\PR08.1.char\PR08.1.char.cpp(10,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  PR08.1.char.vcxproj -> C:\Users\imyku\Desktop\Student\PR08.1.char\x64\Debug\PR08.1.char.exe
